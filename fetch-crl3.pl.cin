@@ -479,6 +479,7 @@ sub parallel_metafiles($@) {
   foreach my $metafile ( sort keys %logoutput ) {
     foreach my $line ( split(/\n/,$logoutput{$metafile}) ) {
       $line =~ /^ERROR\s+(.*)$/ and $::log->err($1);
+      $line =~ /^ERROR\[RETRIEVAL\]\s+(.*)$/ and $::log->retr_err($1);
       $line =~ /^WARN\s+(.*)$/ and $::log->warn($1);
       $line =~ /^VERBOSE\((\d+)\)\s+(.*)$/ and $::log->verb($1,$2);
       $line =~ /^DEBUG\((\d+)\)\s+(.*)$/ and $::log->debug($1,$2);

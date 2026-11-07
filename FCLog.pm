@@ -185,7 +185,7 @@ sub retr_err($@) {
   my $self = shift;
   my $message = "@_";
   return 1 unless ( $self->{"errors"} );
-  $self->output("ERROR",$message);
+  $self->output("ERROR\[RETRIEVAL\]",$message);
   $self->{"retrerrorcount"}++;
   return 1;
 }
