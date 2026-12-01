@@ -10,6 +10,10 @@ Changes in 3.0.26-1
 * Fixed: exit status for 'noretrievalerrors' rcmode was not honoured in 
   parallel retrieval mode. Retrieval errors are now also explicitly marked
   as such in output. Thanks to Laurence Field for reporting this issue.
+  [https://github.com/dlgroep/fetch-crl/issues/8]
+* Fixed: cached CRLs from sources with overlong http expires header were
+  retained too long in the fetch-crl cache. Fix thanks to Petr Vokac.
+  [https://github.com/dlgroep/fetch-crl/issues/9]
 
 Changes in 3.0.25-1
 ----------------------

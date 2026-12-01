@@ -806,7 +806,7 @@ sub verifyAndConvertCRLs($) {
     # cache does. Don't log at warning, since the site cannot fix this
     if ( defined ($self->{"crl"}[$i]{"state"}{"freshuntil"}) and
          ( $self->{"crl"}[$i]{"state"}{"freshuntil"} >
-           ( $self->{"crl"}[$i]{"state"}{"nextupdate"} + 
+           ( $self->{"crl"}[$i]{"state"}{"nextupdate"} - 
              $::cnf->{_}->{expirestolerance} )
          )
       ) {
