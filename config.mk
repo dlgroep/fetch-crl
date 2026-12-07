@@ -2,7 +2,7 @@
 # @(#)config.mk FetchCRL3
 #
 VERSION=3.0.26
-RELEASE=rc2
+RELEASE=1
 
 MANSECT=8
 
